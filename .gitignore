@@ -1,0 +1,18 @@
+# Operator-side secrets — never commit.
+# Ignore every .env variant, then re-allow only the redacted template.
+.env
+.env.*
+!.env.example
+*.env.real-backup
+
+# Local state / snapshots
+venv/
+.venv/
+__pycache__/
+*.pyc
+.redact-backups/
+
+# Editor / OS noise
+*.swp
+*~
+.DS_Store
